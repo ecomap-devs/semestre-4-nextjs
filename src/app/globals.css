@@ -31,6 +31,10 @@
   --terra-clara: light-dark(#f3e1d8, #3a231b);
   --ocre: light-dark(#b8862b, #d9ae57); /* estrelas, atenção */
   --ocre-clara: light-dark(#f4e9cf, #3a2f17);
+  /* O ocre como texto ("Em perigo"). O --ocre tem 2,9:1 sobre o papel no claro, o que basta
+     para as estrelas (gráfico pede 3:1), mas não para texto; desde 28/11/2026 este passa de
+     4,5:1 sobre o papel, o papel-2, o cartão e a mata-clara. No escuro, o ocre já passa de 7:1. */
+  --ocre-texto: light-dark(#825f1e, #d9ae57);
 
   /* Texto sobre um fundo cheio de mata ou terra (botão, filtro ativo): no escuro a mata
      clareia, e o texto por cima fica escuro. */

@@ -49,7 +49,7 @@ export const corDoStatus: Record<StatusConservacao, string> = {
   "Extinta na natureza": "var(--tinta)",
   "Regionalmente extinta": "var(--tinta)",
   "Criticamente em perigo": "var(--terra)",
-  "Em perigo": "var(--ocre)",
+  "Em perigo": "var(--ocre-texto)",
   Vulnerável: "var(--tinta-3)",
   "Não ameaçada": "var(--mata)",
 };
