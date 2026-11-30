@@ -110,7 +110,8 @@ no PR gêmeo, e o contrário também).
 - `--branco`, `--mata-escura`, `--mata-noite` e `--sol` são **fixas**, iguais nos dois
   temas: só para o que fica sobre foto ou faixa escura. `--branco` como fundo de cartão
   vira um cartão branco com texto claro no escuro.
-- Texto com 4,5:1 ou mais sobre o fundo, nos dois temas.
+- Texto com 4,5:1 ou mais sobre o fundo, nos dois temas. O ocre tem duas versões: `--ocre`
+  para as estrelas e outros desenhos, e `--ocre-texto` para texto, como o status "Em perigo".
 - Nos cabeçalhos e no rodapé, a marca é o pino (`public/pino.png`), sem o nome, que fica em
   texto ao lado. Sai do `scripts/identidade/gerar.py`.
 
